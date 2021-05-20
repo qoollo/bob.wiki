@@ -12,7 +12,7 @@ a unique number
 ranging from 0 to N-1, where N is the total number
 of VDisks. The number of VDisks is specifically
 chosen to be several times larger
-than the potential number of physical disks in the cluster 
+than the number of physical disks in the cluster 
 (also taking into account potential future cluster expansion).
 
 # Main terms
