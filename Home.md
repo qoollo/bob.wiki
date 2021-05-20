@@ -1,6 +1,6 @@
 Bob is distributing storage system designed 
 for byte data like photos. 
-It is has decentralized architecture where 
+It has decentralized architecture where 
 each node can handle user calls. 
 [Pearl](https://github.com/qoollo/pearl) 
 uses like backend storage.
