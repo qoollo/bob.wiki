@@ -2,19 +2,18 @@
 Consider a distributed Bob cluster
 that consists of nodes,
 each storing some part of data. Each node, in
-its turn, constitutes a vdisk set consisting
-of several vdisks. Each vdisk consists of 
-replicas. Node select vdisk using distribution
-function (usually mod).
+turn, uses a set of physical disks on which it 
+stores a set of VDisks. VDisks are replicated between nodes.
+Bob node chooses VDisk to store data using distribution function (currently it is _mod_). 
 
 The whole dataset is logically partitioned into
-a predefined number of vdisks, each assigned 
+a predefined number of VDisks, each assigned 
 a unique number
 ranging from 0 to N-1, where N is the total number
-of vdisks. The number of vdisks is specifically
-chosen to be several orders of magnitude larger
-than the potential number of cluster nodes, even
-given future cluster scaling.
+of VDisks. The number of VDisks is specifically
+chosen to be several times larger
+than the potential number of physical disks in the cluster 
+(also taking into account potential future cluster expansion).
 
 # Main terms
 
@@ -31,10 +30,9 @@ and presented in the same config file.
 
 **VDisk** is virtual storage that stores a unique subset
 of data from a dataset. Vdisk has a unique identifier
-and contains multiple replicas. Data from
-VDisk duplicated in replicas.
+and replicated across nodes of cluster.
 
-**Alien** is folder for data that cannot 
-be written to its node. 
-It has the same structure that **normal** folder 
+**Alien** is a folder for the data that cannot 
+be written to its node due to failure. 
+It has the same structure as the **normal** folder 
 but also has "node name" in folder hierarchy.
