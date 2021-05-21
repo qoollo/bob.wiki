@@ -20,6 +20,11 @@ OPTIONS:
     -d <vdisks_count>        min - equal to number of pairs node-disk
 ```
 
+
+`-i` accepts path to input [cluster config](Cluster-config) without `vdisks` field.
+
+`-o` accepts path to output [cluster config](Cluster-config).
+
 ### expand subcommand
 
 ```
@@ -32,6 +37,13 @@ OPTIONS:
     -i <input>            [default: cluster.yaml]
     -o <output>          output file, if not set, use stdout instead
 ```
+
+`-i` accepts path to input [cluster config](Cluster-config).
+
+`-H` accepts path to [hardware config](Cluster-config) 
+without `vdisks` field.
+
+`-o` accepts path to output [cluster config](Cluster-config).
 
 # Bob benchmark tool (bobp)
 Bobp is a utility to benchmark bob by sending 
@@ -57,3 +69,73 @@ OPTIONS:
     -t, --threads <threads>      worker thread count [default: 1]
         --time <time>            max time for benchmark
 ```
+
+# bob_tools
+
+Additional tools for bob can be found 
+[here](https://github.com/qoollo/bob_tools).
+
+## DiskStatusAnalyzer (Alien recovery tool)
+
+### copy-aliens subcommand
+
+Copy aliens from known nodes
+
+#### Options
+```
+  -c, --config    (Default: config.yaml) Configuration file
+```
+
+### copy-vdisk subcommand
+
+Copy vdisk content from one node to another
+
+#### Options
+
+```
+  -v, --vdisk-id    Required. VDisk id
+  -s, --src         Required. Source node name
+  -d, --dst         Required. Destination node name
+  -c, --config      (Default: config.yaml) Configuration file
+```
+
+## DisksMonitoring
+
+### monitor subcommand
+Monitor disks unplugging
+
+#### Options
+```
+  --log-level    (Default: Information) Logging level
+  --port         (Default: 8000) Local bob http api port
+```
+
+### generate-only
+Perform only config generation
+
+#### Options
+```
+  --log-level    (Default: Information) Logging level
+  --port         (Default: 8000) Local bob http api port
+```
+
+## OldPartitionsRemover
+You can specify addresses and threshold in `filename.json`
+and run
+```
+OldPartitionsRemover filename.json
+```
+Or you can specify addresses and threshold in
+command line:
+```
+OldPartitionsRemover [-a address](can be added multiple times) \
+    -t threshold
+```
+
+Additional flags `-noinfo` and `-noerror` can be used.
+
+## RecordsCalculator
+
+RecordsCalculator accepts same arguments as 
+`OldPartitionsRemover`.
+
