@@ -1,5 +1,32 @@
 # Performance tests
-## Average speed and RPS
+
+## Hardware
+
+Each node have following configuration
+
+* **CPU**: Intel(R) Xeon(R) Silver 
+    4210R CPU @ 2.40GHz, 10 cores, 20 threads
+* **HDD**: RAID, 15x6Tb
+* **Network**: 1Gb/s
+* **RAM**: 64Gb + 32Gb swap
+* **Kernel**: Linux 4.18.0-294.el8.x86_64
+
+## Cluster config
+
+* **Nodes**: 3
+* **VDisks**: 45
+* **Replicas**: 3
+* **Max data in blob**: 1000000
+* **Max blob size**: 100000000
+* **Quorum**: 2
+* **Timestamp period**: 60m
+* **Async IO**: disabled, because of the 
+    old kernel version
+
+
+
+## Results
+### Average speed and RPS
 
 | Payload | RPS PUT | RPS GET |
 | ------- | ------- | ------- |
@@ -11,16 +38,16 @@
 | 100000  | 961     | 2586    |
 | 1000000 | 86      | 269     |
 
-## Average speed and RPS with multiple clients (3)
+### Average speed and RPS with multiple clients (3)
 
-### GET
+#### GET
 
 | Payload | RPS#1 | RPS#2 | RPS#3 |
 | ------- | ----- | ----- | ----- |
 | 1000    | 11493 | 11383 | 11495 |
 | 1000000 | 92    | 75    | 117   |
 
-### PUT
+#### PUT
 
 | Payload | RPS#1 | RPS#2 | RPS#3 |
 | ------- | ----- | ----- | ----- |
