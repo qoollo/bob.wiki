@@ -6,7 +6,7 @@ Each node have following configuration
 
 * **CPU**: Intel(R) Xeon(R) Silver 
     4210R CPU @ 2.40GHz, 10 cores, 20 threads
-* **HDD**: RAID, 15x6Tb
+* **HDD**: 15x6Tb
 * **Network**: 1Gb/s
 * **RAM**: 64Gb + 32Gb swap
 * **Kernel**: Linux 4.18.0-294.el8.x86_64
