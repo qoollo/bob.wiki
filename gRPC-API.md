@@ -5,19 +5,18 @@ Bob has an gRPC Api specified in
 
 Don't type any fields for PutOptions and GetOptions structs.
 
-## Methods
 
 <a name="toc"></a>
 
-* [Put](#put)
+- [gRPC API](#grpc-api)
+  - [Methods](#methods)
+    - [Put](#put)
+    - [Get](#get)
+    - [Ping](#ping)
+    - [Exist](#exist)
 
-* [Get](#get)
 
-* [Ping](#ping)
-
-* [Exist](#exist)
-
-<a name="put"></a>
+## Methods
 ### Put 
 Put data to bob cluster by key
 
@@ -39,7 +38,6 @@ Returns:
     * int32 code - error code in case of error
     * string desc - error description
 
-<a name="get"></a>
 ### Get 
 Get data from bob cluster by key
 
@@ -57,7 +55,6 @@ Returns:
   * BlobMeta meta
     * uint64 timestamp - timestamp for versioning
 
-<a name="ping"></a>
 ### Ping 
 Check availability of service
 
@@ -67,7 +64,6 @@ Arguments:
 Returns:
 * Null - empty structure
 
-<a name="exist"></a>
 ### Exist 
 Check if data with presented keys exists
 

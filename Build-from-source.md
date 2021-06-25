@@ -1,10 +1,9 @@
 ## Table of contents
 
-* [Build bob from source](#cargo)
-* [Build docker image](#docker)
-* [Docker-compose examples](#docker_compose)
+- [Build bob from source](#build-bob-from-source)
+- [Build docker image](#build-docker-image)
+- [Docker-compose examples](#docker-compose-examples)
 
-<a name="cargo"></a>
 # Build bob from source
 
 You'll need to 
@@ -38,7 +37,6 @@ cargo build --release --target x86_64-unknown-linux-musl
 Executables will be stored in 
 `target/x86_64-unknown-linux-musl/release` directory.
 
-<a name="docker"></a>
 # Build docker image
 
 Bob have docker images based on `ubuntu` and `alpine` 
@@ -73,7 +71,6 @@ docker build . -f dockerfiles/alpine/Dockerfile -t bob \
     --build-arg RUST_TC_VER=nightly-2021-05-19
 ```
 
-<a name="docker_compose"></a>
 # Docker-compose examples
 
 If you want to test your cluster configuration then 

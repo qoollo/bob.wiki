@@ -1,3 +1,24 @@
+
+- [Cluster config generator (ccg)](#cluster-config-generator-ccg)
+  - [CLI interface](#cli-interface)
+    - [new subcommand](#new-subcommand)
+    - [expand subcommand](#expand-subcommand)
+- [Bob benchmark tool (bobp)](#bob-benchmark-tool-bobp)
+  - [CLI interface](#cli-interface-1)
+- [bob_tools](#bob_tools)
+  - [DiskStatusAnalyzer (Alien recovery tool)](#diskstatusanalyzer-alien-recovery-tool)
+    - [copy-aliens subcommand](#copy-aliens-subcommand)
+      - [Options](#options)
+    - [copy-vdisk subcommand](#copy-vdisk-subcommand)
+      - [Options](#options-1)
+  - [DisksMonitoring](#disksmonitoring)
+    - [monitor subcommand](#monitor-subcommand)
+      - [Options](#options-2)
+    - [generate-only](#generate-only)
+      - [Options](#options-3)
+  - [OldPartitionsRemover](#oldpartitionsremover)
+  - [RecordsCalculator](#recordscalculator)
+
 # Cluster config generator (ccg)
 
 CCG is a utility for generating 
