@@ -1,3 +1,6 @@
+- [Command line parameters for bobd](#command-line-parameters-for-bobd)
+  - [Example](#example)
+
 # Command line parameters for bobd
 
 ```

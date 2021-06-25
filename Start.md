@@ -1,3 +1,7 @@
+- [Start bob in shell](#start-bob-in-shell)
+- [Start bob with docker](#start-bob-with-docker)
+- [Start bob with docker-compose](#start-bob-with-docker-compose)
+
 # Start bob in shell
 
 You can run instance of bob from 

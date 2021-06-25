@@ -1,5 +1,3 @@
-## Table of contents
-
 - [Build bob from source](#build-bob-from-source)
 - [Build docker image](#build-docker-image)
 - [Docker-compose examples](#docker-compose-examples)

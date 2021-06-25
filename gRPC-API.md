@@ -1,5 +1,3 @@
-# gRPC API
-
 Bob has an gRPC Api specified in 
 [bob-grpc/proto/bob.proto](https://github.com/qoollo/bob/blob/master/bob-grpc/proto/bob.proto).
 

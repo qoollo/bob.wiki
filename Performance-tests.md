@@ -1,6 +1,11 @@
-# Performance tests
-
-## Hardware
+- [Hardware](#hardware)
+- [Cluster config](#cluster-config)
+- [Results](#results)
+  - [Average speed and RPS](#average-speed-and-rps)
+  - [Average speed and RPS with multiple clients (3)](#average-speed-and-rps-with-multiple-clients-3)
+    - [GET](#get)
+    - [PUT](#put)
+# Hardware
 
 Each node have following configuration
 
@@ -11,7 +16,7 @@ Each node have following configuration
 * **RAM**: 64Gb + 32Gb swap
 * **Kernel**: Linux 4.18.0-294.el8.x86_64
 
-## Cluster config
+# Cluster config
 
 * **Nodes**: 3
 * **VDisks**: 45
@@ -25,8 +30,8 @@ Each node have following configuration
 
 
 
-## Results
-### Average speed and RPS
+# Results
+## Average speed and RPS
 
 | Payload | RPS PUT | RPS GET |
 | ------- | ------- | ------- |
@@ -38,16 +43,16 @@ Each node have following configuration
 | 100000  | 961     | 2586    |
 | 1000000 | 86      | 269     |
 
-### Average speed and RPS with multiple clients (3)
+## Average speed and RPS with multiple clients (3)
 
-#### GET
+### GET
 
 | Payload | RPS#1 | RPS#2 | RPS#3 |
 | ------- | ----- | ----- | ----- |
 | 1000    | 11493 | 11383 | 11495 |
 | 1000000 | 92    | 75    | 117   |
 
-#### PUT
+### PUT
 
 | Payload | RPS#1 | RPS#2 | RPS#3 |
 | ------- | ----- | ----- | ----- |

@@ -1,3 +1,6 @@
+- [Conceptual architecture](#conceptual-architecture)
+- [Main terms](#main-terms)
+
 # Conceptual architecture
 Consider a distributed Bob cluster
 that consists of nodes,

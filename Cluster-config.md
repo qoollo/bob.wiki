@@ -4,7 +4,6 @@ configuration file and instructions for the generation
 of this configuration with CCG. An example
 configuration can be found [here](https://github.com/qoollo/bob/blob/master/config-examples/cluster.yaml).
 
-## Table of contents
 * [Config specification](#config_specification)
   * [cluster](#cluster_type)
     * [cluster_nodes](#cluster_nodes_field)

@@ -3,8 +3,6 @@ configuration file. An example
 configuration can be found [here](https://github.com/qoollo/bob/blob/master/config-examples/node.yaml).
 
 
-## Table of contents
-
 * [Specification](#specification)
   * [node](#node_type)
     * [log_config](#node_log_config_field)
