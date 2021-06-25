@@ -6,12 +6,11 @@ Don't type any fields for PutOptions and GetOptions structs.
 
 <a name="toc"></a>
 
-- [gRPC API](#grpc-api)
-  - [Methods](#methods)
-    - [Put](#put)
-    - [Get](#get)
-    - [Ping](#ping)
-    - [Exist](#exist)
+- [Methods](#methods)
+  - [Put](#put)
+  - [Get](#get)
+  - [Ping](#ping)
+  - [Exist](#exist)
 
 
 ## Methods
@@ -22,7 +21,7 @@ Arguments:
 
 * PutRequest
   * BlobKey key
-    * uint64 key
+    * bytes key
   * Blob data
   * PutOptions options
     * repeated string remote_nodes - list of nodes
@@ -42,7 +41,7 @@ Get data from bob cluster by key
 Arguments:
 * GetRequest
   * BlobKey key
-    * uint64 key
+    * bytes key
   * GetOptions options
     * bool force_node - force operation to be served by node to which it comes
     * GetSource source - set source for data reading
@@ -68,7 +67,7 @@ Check if data with presented keys exists
 Arguments:
 * ExistRequest
   * repeated BlobKey keys - array of BlobKey
-    * uint64 key
+    * bytes key
   * GetOptions options
     * bool force_node - force operation to be served by node to which it comes
     * GetSource source - set source for data reading

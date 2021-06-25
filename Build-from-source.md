@@ -1,4 +1,6 @@
 - [Build bob from source](#build-bob-from-source)
+  - [Change key size](#change-key-size)
+  - [Musl](#musl)
 - [Build docker image](#build-docker-image)
 - [Docker-compose examples](#docker-compose-examples)
 
@@ -21,9 +23,21 @@ cargo build --release
 
 Executables will be stored in `target/release` directory.
 
+## Change key size
+
+By default bob uses key with size 8 bytes. You can change key size using 
+enviroment variable `BOB_KEY_SIZE`.
+
+For example:
+```
+BOB_KEY_SIZE=4 cargo build --release
+```
+
+## Musl
+
 You can also build bob with musl C standart library.
 
-Firstly you need to add musl component:
+Firstly you need to add musl target to your rust toolchain:
 ```
 rustup target add x86_64-unknown-linux-musl
 ```
