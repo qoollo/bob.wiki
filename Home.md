@@ -16,3 +16,4 @@ uses like backend storage.
 1. [REST API description](REST-API)
 1. [Tools description](Tools)
 1. [Performance tests](Performance-tests)
+1. [Metrics](Metrics)
