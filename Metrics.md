@@ -18,7 +18,7 @@ Uses [this](https://docs.rs/metrics-exporter-prometheus/0.5.0/metrics_exporter_p
 
 ### Client
 
-client - metrics, which are related to FORCE operations (FORCE operation is operation requested by one to node to send data to another (this operation is performed during data replication))
+client - metrics, which are related to FORCE operations (FORCE operation is operation requested by one node to send data to other node (this operation is performed during data replication))
 
 #### Metrics
 
