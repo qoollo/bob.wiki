@@ -1,5 +1,5 @@
-Bob is distributing storage system designed 
-for byte data like photos. 
+Bob is a distributed storage system designed 
+for byte data e.g. photos. 
 It has decentralized architecture where 
 each node can handle user calls. 
 [Pearl](https://github.com/qoollo/pearl) 
