@@ -19,8 +19,8 @@ same cluster.
 
 # Start bob with docker
 
-Firstly you should [build](Build-from-source#docker)
-bob docker image. This image accept path to 
+First you should [build](Build-from-source#docker)
+bob docker image. This image accepts path to 
 [cluster config](Cluster-config)
 as first argument and path to 
 [node config](Bob-config) as second argument.
@@ -36,7 +36,7 @@ docker run -d -v CONFIG_DIR:/configs bob cluster.yaml nodeN.yaml
 
 # Start bob with docker-compose
 
-Firstly you should [build](Build-from-source#docker_compose)
+First you should [build](Build-from-source#docker_compose)
 docker-compose services.
 
 Then you can run cluster from directory
