@@ -3,7 +3,7 @@ for byte data e.g. photos.
 It has decentralized architecture where 
 each node can handle user calls. 
 [Pearl](https://github.com/qoollo/pearl) 
-uses like backend storage.
+is used as a backend storage.
 
 
 1. [Conceptual architecture and main terms](Conceptual-architecture-and-main-terms)
