@@ -75,3 +75,11 @@ Arguments:
 Returns:
 * ExistResponse
   * repeated bool exist
+
+## BobMeta
+```
+message BlobMeta {
+	int64 timestamp = 1; 
+}
+```
+Timestamp used for data versioning and user must set this field.
